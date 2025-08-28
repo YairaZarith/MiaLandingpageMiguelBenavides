@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+    <title>Mi CV - Landing Page</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="section profile-section">
+        <div class="profile-container">
+            <img src="./miguel.jpg" alt="Tu Foto de Perfil" class="profile-photo">
+            <h1 class="profile-name">Miguel Benavides</h1>
+            <p class="profile-summary">
+                 
+            </p>
+            <div class="contact-info">
+                <p><strong>Correo:</strong><a href="mailto:elias.vance.dev@email.com"> miguelbenavides0203@gmail.com </a></p>
+                <p><strong>Teléfono:</strong><a href="http://wa.me/+573105551234" target="_blank" rel="noopener noreferrer">+57 314 4695241</a></p>
+            </div>Soy una persona práctica, analítica y con pasión por la tecnología y la eficiencia industrial.
+Estudio Ingeniería Electromecánica porque me motiva crear y mantener sistemas que integren lo eléctrico y lo mecánico de forma eficiente.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Estudios y Experiencia</h2>
+        <div class="section-content">
+            <h3>Estudios Realizados</h3>
+            <ul class="list">
+                <li>
+                    <h4>Ingeniería Electromecánica | universidad Nacional</h4>
+                    <p>Ingeniería Electromecánica | Año de Finalización: 2026</p>
+                    <P>Descripción: La Ingeniería Electromecánica combina conocimientos eléctricos, electrónicos y mecánicos para diseñar, mantener y mejorar maquinaria, instalaciones industriales y sistemas automatizados.
+Forma profesionales capaces de integrar tecnologías para optimizar procesos y garantizar el funcionamiento de equipos complejos.</P>
+                </li>
+                <li>
+                    <h4>Ingeniería Mareomotriz | Universidad Nacional</h4>
+                    <p>Ingeniería Mareomotriz | Año de Finalización: 2028</p>
+                    <p>Descripción: La Ingeniería Mareomotriz se enfoca en diseñar, implementar y mantener sistemas que generan energía eléctrica a partir del movimiento de las mareas.
+Combina conocimientos de ingeniería civil, mecánica, eléctrica y ambiental para desarrollar fuentes de energía renovable seguras y sostenibles.</p>
+                </li>
+            </ul>
+
+            <h3>Experiencia Laboral</h3>
+            <ul class="list">
+                <li>
+                    <h4>Proyectos de Energía Renovable | Ecopetrol</h4>
+                    <p>Enero 2027 - Diciembre 2027 <br>Descripción: Participé en estudios técnicos para evaluar el potencial mareomotriz en zonas costeras, selección de tecnologías apropiadas y diseño preliminar de estructuras generadoras.
+Colaboré en análisis de impacto ambiental y propuestas de integración energética.</p>
+                </li>
+                <li>
+                    <h4>Instalaciones Eléctricas | Ecopetrol </h4>
+                    <p>Julio 2028 - Presente <br>Descripción: Realicé instalaciones eléctricas industriales y residenciales, montaje de tableros, canalización, cableado y pruebas de funcionamiento.
+Aseguré el cumplimiento de normas técnicas y de seguridad. </p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section skills-section">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="list-inline">
+                    <li>Instalaciones eléctricas y mecánicas</li>
+                    <li>Mantenimiento de equipos industriales</li>
+                    <li>Interpretación de planos</li>
+                    <li>Uso de instrumentos de medición</li>
+                    <li>Automatización básica</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Habilidades Blandas</h3>
+                <ul class="list-inline">
+                    <li>Trabajo en equipo</li>
+                    <li>Responsabilidad</li>
+                    <li>Resolución de problemas</li>
+                    <li>Comunicación</li>
+                    <li>Adaptabilidad</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="linktree" class="section linktree-section">
+        <h2 class="section-title">Mis Redes y Proyectos</h2>
+        <div class="linktree-container">
+            <img src="./miguel.jpg" alt="Tu Foto de Perfil" class="profile-photo">
+            <a href="URL_GITHUB" target="_blank" class="linktree-link"><strong>GitHub</strong></a>
+            <a href="URL_LINKEDIN" target="_blank" class="linktree-link"><strong>LinkedIn</strong></a>
+            <a href="URL_PORTAFOLIO" target="_blank" class="linktree-link"><strong>Portafolio</strong></a>
+            </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctame</h2>
+        <form action="https://formspree.io/f/tu-email-de-formspree" method="POST" class="contact-form">
+            <input type="text" name="nombre" placeholder="Tu Nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu Correo Electrónico" required>
+            <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Elias Vance <br> Todos los derechos reservados.</p>
+        <p>Desde el ❤️ del CASD para todo el mundo</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
